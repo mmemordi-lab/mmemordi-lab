@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Michael Emordi banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5b46b8" />
+      <stop offset="55%" stop-color="#7c5ce6" />
+      <stop offset="100%" stop-color="#9b78f2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background base with rounded corners -->
+  <rect width="1200" height="280" rx="12" fill="url(#bgGrad)" />
+
+  <!-- Wave paths along the bottom -->
+  <path
+    d="M0,195 C240,255 420,145 690,195 C920,238 1060,185 1200,210 L1200,280 L0,280 Z"
+    fill="#ffffff"
+    fill-opacity="0.18"
+  />
+  <path
+    d="M0,225 C300,175 560,265 860,215 C1020,188 1120,220 1200,235 L1200,280 L0,280 Z"
+    fill="#2a1d5c"
+    fill-opacity="0.22"
+  />
+
+  <!-- Typography -->
+  <text
+    x="600"
+    y="128"
+    text-anchor="middle"
+    fill="#ffffff"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="54"
+    font-weight="700"
+    letter-spacing="-0.5"
+  >
+    Michael Emordi
+  </text>
+  <text
+    x="600"
+    y="174"
+    text-anchor="middle"
+    fill="#f3efff"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="22"
+    font-weight="500"
+    letter-spacing="0.4"
+  >
+    C programming · Python programming · Cybersecurity · System administrator . Github
+  </text>
+</svg>
