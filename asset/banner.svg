@@ -1,50 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Michael Emordi banner">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5b46b8" />
-      <stop offset="55%" stop-color="#7c5ce6" />
-      <stop offset="100%" stop-color="#9b78f2" />
-    </linearGradient>
-  </defs>
+Hi, my name is Michael Emordi.
 
-  <!-- Background base with rounded corners -->
-  <rect width="1200" height="280" rx="12" fill="url(#bgGrad)" />
+Machine Learning · Full-Stack Web Development · Business Intelligence (Tableau / Power BI) · Salesforce Development
 
-  <!-- Wave paths along the bottom -->
-  <path
-    d="M0,195 C240,255 420,145 690,195 C920,238 1060,185 1200,210 L1200,280 L0,280 Z"
-    fill="#ffffff"
-    fill-opacity="0.18"
-  />
-  <path
-    d="M0,225 C300,175 560,265 860,215 C1020,188 1120,220 1200,235 L1200,280 L0,280 Z"
-    fill="#2a1d5c"
-    fill-opacity="0.22"
-  />
+> 🎯 **Open to:** Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
 
-  <!-- Typography -->
-  <text
-    x="600"
-    y="128"
-    text-anchor="middle"
-    fill="#ffffff"
-    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-    font-size="54"
-    font-weight="700"
-    letter-spacing="-0.5"
-  >
-    Michael Emordi
-  </text>
-  <text
-    x="600"
-    y="174"
-    text-anchor="middle"
-    fill="#f3efff"
-    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-    font-size="22"
-    font-weight="500"
-    letter-spacing="0.4"
-  >
-    C programming · Python programming · Cybersecurity · System administrator . Github
-  </text>
-</svg>
+#### Portal Navigation
+[![Profile Home](https://img.shields.io/badge/Profile_Home-2563EB?style=for-the-badge)](https://github.com/Samuelnnadi/Samuelnnadi)
+[![Repositories](https://img.shields.io/badge/Repositories-0EA5E9?style=for-the-badge)](https://github.com/Samuelnnadi?tab=repositories)
+[![Featured Projects](https://img.shields.io/badge/Featured_Projects-7C3AED?style=for-the-badge)](#featured-projects)
+[![Charts](https://img.shields.io/badge/Charts-10B981?style=for-the-badge)](#visualizations--charts)
+
+#### Featured Projects
+| Project | Domain & Impact | Stack |
+| :--- | :--- | :--- |
+| **[Specdums Governance Portal](https://github.com/Samuelnnadi/Specdums-governance-portal)** | Digital corporate governance, shareholder administration, financial tracking & resolutions portal | `JavaScript` · `HTML/CSS` · `Google Apps Script` |
+| **[Cancer Detector](https://github.com/Samuelnnadi/Cancer-detector)** | Automated medical image screening & diagnostic classification pipeline | `Python` · `Deep Learning` · `Computer Vision` |
+| **[Brain Cancer Detection](https://github.com/Samuelnnadi/brain-cancer-detection)** | MRI tumor classification and neural network evaluation workflow | `Jupyter Notebook` · `Python` · `CNN` |
+| **[Health Insurance Predictor](https://github.com/Samuelnnadi/Health-insurance-predictor)** | Predictive healthcare cost & risk modeling with regression & ensemble ML | `Jupyter Notebook` · `Python` · `XGBoost / ML` |
+| **[Ngwo Community Portal](https://github.com/Samuelnnadi/ngwo)** | Community engagement, coordination & information web platform | `JavaScript` · `Web Dev` |
+| **[Industrial Project Submission](https://github.com/Samuelnnadi/Industrial-Project-submission)** | Structured TypeScript application & end-to-end engineering deliverable | `TypeScript` · `Full-Stack` |
+
+#### Project Showcase Cards
+[![Pinned Project Showcase](./project-showcase.svg?v=2)](https://github.com/Samuelnnadi?tab=repositories)
+
+#### Core Stack & ML Models
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow_/_PyTorch-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=111827)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=111827)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=111827)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=111827)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+
+**ML Architectures:** `MobileNetV2 / V3` · `YOLOv8` · `ResNet & EfficientNet` · `BERT / Transformers` · `XGBoost & Random Forest`
+
+#### Visualizations & Charts
+![Language & Stack Breakdown](./lang-breakdown.svg)
+
+![Commit & PR Velocity](./commit-velocity.svg)
+
+#### Connect
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Samuelnnadi)
