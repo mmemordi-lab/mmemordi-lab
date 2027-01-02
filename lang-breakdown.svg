@@ -1,17 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="155" viewBox="0 0 760 155" role="img" aria-label="Language and Stack Breakdown">
-  <rect width="760" height="155" rx="10" fill="#0d1117" stroke="#30363d" />
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210">
+  <rect width="760" height="210" rx="10" fill="#0d1117" stroke="#30363d"/>
   <text x="24" y="34" fill="#e6edf3" font-family="sans-serif" font-size="15" font-weight="700">Language &amp; Stack Breakdown</text>
   <text x="736" y="34" text-anchor="end" fill="#848d97" font-family="monospace" font-size="12">Samuelnnadi</text>
-  <rect x="24" y="52" width="270" height="14" rx="7" fill="#3776AB" />
-  <rect x="298" y="52" width="200" height="14" rx="7" fill="#F7DF1E" />
-  <rect x="502" y="52" width="142" height="14" rx="7" fill="#47A248" />
-  <rect x="648" y="52" width="88" height="14" rx="7" fill="#E97627" />
-  <circle cx="30" cy="96" r="5" fill="#3776AB" />
-  <text x="42" y="100" fill="#e6edf3" font-family="sans-serif" font-size="12.5">Python &amp; ML (38%)</text>
-  <circle cx="205" cy="96" r="5" fill="#F7DF1E" />
-  <text x="217" y="100" fill="#e6edf3" font-family="sans-serif" font-size="12.5">Web Dev (28%)</text>
-  <circle cx="365" cy="96" r="5" fill="#47A248" />
-  <text x="377" y="100" fill="#e6edf3" font-family="sans-serif" font-size="12.5">MongoDB/Firebase/SF (20%)</text>
-  <circle cx="585" cy="96" r="5" fill="#E97627" />
-  <text x="597" y="100" fill="#e6edf3" font-family="sans-serif" font-size="12.5">Tableau/Power BI (14%)</text>
+
+  <g transform="translate(115, 118) rotate(-90)">
+    <circle r="50" cx="0" cy="0" fill="transparent" stroke="#3776AB" stroke-width="22" stroke-dasharray="119.4 314.16" stroke-dashoffset="0"/>
+    <circle r="50" cx="0" cy="0" fill="transparent" stroke="#F7DF1E" stroke-width="22" stroke-dasharray="88.0 314.16" stroke-dashoffset="-119.4"/>
+    <circle r="50" cx="0" cy="0" fill="transparent" stroke="#47A248" stroke-width="22" stroke-dasharray="62.8 314.16" stroke-dashoffset="-207.4"/>
+    <circle r="50" cx="0" cy="0" fill="transparent" stroke="#E97627" stroke-width="22" stroke-dasharray="44.0 314.16" stroke-dashoffset="-270.2"/>
+  </g>
+  <text x="115" y="114" text-anchor="middle" fill="#e6edf3" font-family="sans-serif" font-size="16" font-weight="700">4 Core</text>
+  <text x="115" y="131" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="10.5">STACKS</text>
+
+  <rect x="235" y="68" width="12" height="12" rx="3" fill="#3776AB"/>
+  <text x="256" y="79" fill="#e6edf3" font-family="sans-serif" font-size="13.5">Python &amp; ML</text>
+  <text x="515" y="79" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="13">38%</text>
+
+  <rect x="235" y="98" width="12" height="12" rx="3" fill="#F7DF1E"/>
+  <text x="256" y="109" fill="#e6edf3" font-family="sans-serif" font-size="13.5">Web Dev (JS / TS / React)</text>
+  <text x="515" y="109" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="13">28%</text>
+
+  <rect x="235" y="128" width="12" height="12" rx="3" fill="#47A248"/>
+  <text x="256" y="139" fill="#e6edf3" font-family="sans-serif" font-size="13.5">Databases, Cloud &amp; Salesforce</text>
+  <text x="515" y="139" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="13">20%</text>
+
+  <rect x="235" y="158" width="12" height="12" rx="3" fill="#E97627"/>
+  <text x="256" y="169" fill="#e6edf3" font-family="sans-serif" font-size="13.5">BI &amp; Reporting</text>
+  <text x="515" y="169" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="13">14%</text>
 </svg>
