@@ -1,4 +1,7 @@
-![Cover Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,100:4C1D95&height=200&section=header&text=Samuel%20Nnadi&fontColor=FFFFFF&fontSize=50&fontAlignY=38&desc=Machine%20Learning%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20BI%20%E2%80%A2%20Salesforce&descAlignY=60&descSize=18)
+<div align="center">
+  <img src="./asset/banner.svg" alt="Banner" width="100%" />
+</div>
+
 
 **Building governance portals, data-driven web applications, and applied machine learning workflows.**
 # Hi, I'm Michael Emordi
